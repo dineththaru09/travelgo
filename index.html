@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TravelGo — discover destinations, find beautiful stays and plan your next escape.">
+  <title>TravelGo | Explore the world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-icon">T</span> Travel<span>Go</span></a>
+    <button class="menu-toggle" aria-label="Open navigation">☰</button>
+    <nav class="nav">
+      <a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#stays">Stays</a><a href="#packages">Packages</a>
+      <a class="nav-button" href="#booking">Plan a trip</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">DISCOVER YOUR SOMEWHERE</p>
+        <h1>Journeys that<br>stay with you.</h1>
+        <p class="hero-text">Find extraordinary places, beautiful stays and unforgettable experiences with TravelGo.</p>
+        <form class="search-box" id="searchForm">
+          <label>Where do you want to go?<input id="destinationSearch" type="text" placeholder="Try Ella, Bali, Mirissa..."></label>
+          <label>Travel date<input id="travelDate" type="date"></label>
+          <button class="button" type="submit">Explore <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="destinations">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORE THE WORLD</p><h2>Popular destinations</h2><p class="section-subtitle">Places that make you want to pack your bags.</p></div>
+        <a class="view-link" href="#destinations">Discover more ↗</a>
+      </div>
+      <div class="cards" id="destinationCards">
+        <article class="destination-card" data-search="ella sri lanka"><img src="https://images.unsplash.com/photo-1588598198321-9735fd5f4f2b?auto=format&fit=crop&w=900&q=85" alt="Ella mountain landscape"><div class="card-overlay"><span>SRI LANKA</span><h3>Ella</h3><p>Misty mountains & scenic views</p></div></article>
+        <article class="destination-card" data-search="mirissa sri lanka beach"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Tropical beach"><div class="card-overlay"><span>SRI LANKA</span><h3>Mirissa</h3><p>Sun, sand & ocean breeze</p></div></article>
+        <article class="destination-card" data-search="sigiriya sri lanka culture"><img src="https://images.unsplash.com/photo-1588258524675-c6a6f1f9e1f5?auto=format&fit=crop&w=900&q=85" alt="Sigiriya landscape"><div class="card-overlay"><span>SRI LANKA</span><h3>Sigiriya</h3><p>History meets adventure</p></div></article>
+        <article class="destination-card" data-search="bali indonesia island"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85" alt="Bali tropical temple"><div class="card-overlay"><span>INDONESIA</span><h3>Bali</h3><p>Island life at its finest</p></div></article>
+        <article class="destination-card" data-search="kyoto japan culture"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85" alt="Kyoto traditional street"><div class="card-overlay"><span>JAPAN</span><h3>Kyoto</h3><p>Tradition in every corner</p></div></article>
+        <article class="destination-card" data-search="santorini greece island"><img src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&fit=crop&w=900&q=85" alt="Santorini sea view"><div class="card-overlay"><span>GREECE</span><h3>Santorini</h3><p>Blue views & golden sunsets</p></div></article>
+      </div>
+      <p class="empty-message" id="noResults" hidden>No destinations found. Try another search.</p>
+    </section>
+
+    <section class="section soft" id="stays">
+      <div class="section-heading">
+        <div><p class="eyebrow">REST & RECHARGE</p><h2>Handpicked stays</h2><p class="section-subtitle">Beautiful places to make yourself at home.</p></div>
+      </div>
+      <div class="cards stay-cards">
+        <article class="stay-card"><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=900&q=85" alt="Mountain hotel"><div class="stay-info"><div class="stay-meta"><span>Ella, Sri Lanka</span><span>★ 4.8</span></div><h3>The Mountain Nest</h3><p>Quiet boutique stay with a beautiful valley view.</p><div class="price-row"><strong>LKR 18,500 <small>/ night</small></strong><button class="small-button book-stay" data-stay="The Mountain Nest" data-price="18500">Book now</button></div></div></article>
+        <article class="stay-card"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="Coastal resort"><div class="stay-info"><div class="stay-meta"><span>Mirissa, Sri Lanka</span><span>★ 4.7</span></div><h3>Coastline Mirissa</h3><p>Relax by the ocean in a tropical hideaway.</p><div class="price-row"><strong>LKR 26,000 <small>/ night</small></strong><button class="small-button book-stay" data-stay="Coastline Mirissa" data-price="26000">Book now</button></div></div></article>
+        <article class="stay-card"><img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=85" alt="Tropical villa"><div class="stay-info"><div class="stay-meta"><span>Bali, Indonesia</span><span>★ 4.9</span></div><h3>Ubud Garden Villa</h3><p>A lush escape surrounded by tropical greenery.</p><div class="price-row"><strong>LKR 39,000 <small>/ night</small></strong><button class="small-button book-stay" data-stay="Ubud Garden Villa" data-price="39000">Book now</button></div></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="section-heading"><div><p class="eyebrow">TRAVEL YOUR WAY</p><h2>Featured packages</h2><p class="section-subtitle">A little planning. A lot of memories.</p></div></div>
+      <div class="package-grid">
+        <article class="package-card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Mountain travel"><div class="package-content"><span class="pill">3 DAYS · SRI LANKA</span><h3>Ella Escape</h3><p>Waterfalls, tea country views and an iconic train ride.</p><div class="package-bottom"><strong>LKR 42,000 <small>/ person</small></strong><button class="text-button book-package" data-package="Ella Escape" data-price="42000">Choose package →</button></div></div></article>
+        <article class="package-card"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=85" alt="Beach holiday"><div class="package-content"><span class="pill">4 DAYS · SRI LANKA</span><h3>Southern Coast Getaway</h3><p>Beach time, coastal dining and a sunset boat trip.</p><div class="package-bottom"><strong>LKR 58,000 <small>/ person</small></strong><button class="text-button book-package" data-package="Southern Coast Getaway" data-price="58000">Choose package →</button></div></div></article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-copy"><p class="eyebrow">LET'S MAKE IT HAPPEN</p><h2>Your next chapter starts somewhere.</h2><p>Send a booking request and start planning your next unforgettable escape.</p><div class="booking-note">✦ No payment required for this demo booking.</div></div>
+      <form class="booking-form" id="bookingForm">
+        <div class="form-row"><label>Your name<input id="guestName" type="text" placeholder="Full name" required></label><label>Email address<input id="guestEmail" type="email" placeholder="you@example.com" required></label></div>
+        <label>Destination or stay<input id="bookingPlace" type="text" placeholder="Where would you like to go?" required></label>
+        <div class="form-row"><label>Travel date<input id="bookingDate" type="date" required></label><label>Number of guests<select id="guestCount"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></div>
+        <button class="button full-button" type="submit">Send booking request ↗</button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section testimonials">
+      <p class="eyebrow">TRAVELLER STORIES</p><h2>Collect moments, not things.</h2>
+      <blockquote>“TravelGo made planning our little escape so simple. We found a beautiful stay and had the best time exploring Ella.”</blockquote>
+      <p class="quote-author">— A happy traveller</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="logo footer-logo" href="#home"><span class="logo-icon">T</span> Travel<span>Go</span></a><p>Go beyond the ordinary. Make every journey count.</p><div class="footer-links"><a href="#destinations">Destinations</a><a href="#stays">Stays</a><a href="#packages">Packages</a><a href="#booking">Contact</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> TravelGo. All rights reserved.</span><span>Designed for curious travellers.</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
